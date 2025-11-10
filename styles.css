@@ -344,7 +344,8 @@ body {
   .nav-links {
     gap: 20px;
   }
-  /* Use fluid card sizing */
+
+  
   .team-member {
     width: 100%;
     max-width: 260px;
@@ -399,7 +400,6 @@ body {
     border-bottom: none;
   }
 
-  /* Use fluid card sizing */
   .team-member {
     width: 100%;
     max-width: 260px;
@@ -430,7 +430,6 @@ body {
     font-size: 28px;
   }
 
-  /* Single column grid on very small screens */
   .team-grid {
     grid-template-columns: 1fr;
   }
